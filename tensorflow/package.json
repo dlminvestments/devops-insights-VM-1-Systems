@@ -71,7 +71,7 @@
  
     "@types/yargs": "17.0.32",
  
-    "clang-format": "1.8.0",
+    "clang-format-node": "2.0.0",
     "jasmine": "5.1.0",
     "node-fetch": "3.3.2",
     "nyc": "17.0.0",
